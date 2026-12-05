@@ -48,15 +48,23 @@ Before running the training script:
 
 The original training entry point is train_A_G_Fs.py. It is not presented as a verified one-command reproduction. Numerical performance should be taken from the paper until an independent rerun is recorded with its exact environment and data split.
 
+
+The current tree does not contain a standalone licence file. Consult the archived release and the authors before redistributing code or model weights. Dataset licences remain separate.
+
+## Author and maintainer
+
+**Arman Asgharpoor Golroudbari**
+
+[ORCID](https://orcid.org/0000-0001-6271-4533) · [Google Scholar](https://scholar.google.com/citations?user=IlAgF9UAAAAJ) · [Academic website](https://armanasq.github.io/) · [GitHub](https://github.com/Armanasq) · [Academic email](mailto:A.Asgharpoor@ut.ac.ir)
+
 ## Citation
 
-Use [CITATION.cff](CITATION.cff) for the archived software. For the scientific contribution:
+For the published scientific contribution, cite the Measurement article. Citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 ```bibtex
 @article{golroudbari2023attitude,
   author = {Asgharpoor Golroudbari, Arman and Sabour, Mohammad Hossein},
-  title = {Generalizable end-to-end deep learning frameworks for real-time
-           attitude estimation using 6DoF inertial measurement units},
+  title = {{Generalizable end-to-end deep learning frameworks for real-time attitude estimation using 6DoF inertial measurement units}},
   journal = {Measurement},
   year = {2023},
   pages = {113105},
@@ -64,4 +72,15 @@ Use [CITATION.cff](CITATION.cff) for the archived software. For the scientific c
 }
 ```
 
-The current tree does not contain a standalone licence file. Consult the archived release and the authors before redistributing code or model weights. Dataset licences remain separate.
+For the archived software release:
+
+```bibtex
+@software{golroudbari2023attitude_software,
+  author = {Asgharpoor Golroudbari, Arman and Sabour, Mohammad Hossein},
+  title = {{End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU}},
+  year = {2023},
+  version = {1.0.0},
+  doi = {10.5281/zenodo.7850047},
+  url = {https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU}
+}
+```
